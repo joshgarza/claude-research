@@ -6,7 +6,7 @@ import type { QueueItem } from "./types.ts";
 
 const DB_PATH =
   process.env.HOPPER_DB ??
-  "/home/josh/coding/claude/hopper-shared/data/hopper.db";
+  "/home/josh/coding/state/hopper/data/hopper.db";
 
 export function openDb(): DatabaseSync {
   const db = new DatabaseSync(DB_PATH);

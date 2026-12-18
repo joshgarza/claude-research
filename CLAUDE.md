@@ -6,19 +6,11 @@ A process-oriented research repository where Claude agents conduct research sess
 - Team: `JOS`
 - Project: `claude-research`
 
-## CLI
+## Project layout
 
-All commands via:
-```bash
-node --experimental-strip-types /home/josh/coding/claude/task-runner/main/src/cli.ts <command>
-```
-
-```bash
-<cli> add-ticket "Title" --team JOS --project claude-research [--description "Details"]
-<cli> run JOS-42
-<cli> review <pr-url>
-<cli> standup --project claude-research
-```
+Follow [ADR 0001](/home/josh/coding/projects/platform/worktrees/main/docs/decisions/0001-shared-development-platform.md).
+Research uses `/home/josh/coding/projects/research/worktrees/main`.
+The shared Hopper database is at `/home/josh/coding/state/hopper/data/hopper.db`.
 
 ## File Structure
 

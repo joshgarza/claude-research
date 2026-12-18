@@ -29,7 +29,7 @@ if [[ -z "$FILE_PATH" ]]; then
 fi
 
 # Resolve to path relative to the research project root
-PROJECT_ROOT="/home/josh/coding/claude/research"
+PROJECT_ROOT="/home/josh/coding/projects/research/worktrees/main"
 REL_PATH="${FILE_PATH#$PROJECT_ROOT/}"
 
 # Allow: research/* (but not research/automation/*)

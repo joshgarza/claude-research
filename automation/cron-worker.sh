@@ -5,6 +5,6 @@
 export HOME="/home/josh"
 export PATH="$HOME/.local/bin:$HOME/.nvm/versions/node/v24.12.0/bin:$PATH"
 
-cd /home/josh/coding/claude/research
+cd /home/josh/coding/projects/research/worktrees/main
 
 node --experimental-strip-types automation/worker.ts
